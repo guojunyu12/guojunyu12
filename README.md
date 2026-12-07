@@ -22,8 +22,8 @@
 | Project | 它解决什么 | Live proof |
 | --- | --- | --- |
 | 🖼️ [**梗屿 Moodisle**](https://guojunyu12.github.io/cases/moodisle.html) | 给写文章的人按段落推荐配图，选好后可直接复制到公众号。 | [![在线体验梗屿](https://img.shields.io/badge/demo-live-151515?style=flat-square)](https://gjy004.icu/) |
-| 🏋️ [**健身 Personal-Agent**](https://github.com/guojunyu12/Personal-Agent) | 把训练打卡、餐照确认和体重变化记在一处，每周一起复盘。 | [![Personal-Agent 星标数](https://img.shields.io/github/stars/guojunyu12/Personal-Agent?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/Personal-Agent/stargazers) |
-| 🧰 [**GEO 自动化工具包**](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) | 帮内容运营把主稿改成多平台稿件，再核对豆包回答里是否提到了品牌。 | [![GEO 工具包星标数](https://img.shields.io/github/stars/guojunyu12/GEO-Automation-Skill-Pack?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/GEO-Automation-Skill-Pack/stargazers) |
+| 🏋️ [**健身 Personal-Agent**](https://github.com/guojunyu12/Personal-Agent) | 把训练打卡、餐照确认和体重变化记在一处，每周一起复盘。 | [![Personal-Agent 星标数](https://img.shields.io/github/stars/guojunyu12/Personal-Agent?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/Personal-Agent) |
+| 🧰 [**GEO 自动化工具包**](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) | 帮内容运营把主稿改成多平台稿件，再核对豆包回答里是否提到了品牌。 | [![GEO 工具包星标数](https://img.shields.io/github/stars/guojunyu12/GEO-Automation-Skill-Pack?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) |
 
 <details>
 <summary>当前版本与使用资料</summary>
