@@ -19,29 +19,20 @@
 
 ## ⭐ 代表作
 
-### 🖼️ 梗屿 Moodisle
+| Project | 它解决什么 | Live proof |
+| --- | --- | --- |
+| 🖼️ [**梗屿 Moodisle**](https://guojunyu12.github.io/cases/moodisle.html) | 给写文章的人按段落推荐配图，选好后可直接复制到公众号。 | [![在线体验梗屿](https://img.shields.io/badge/demo-live-151515?style=flat-square)](https://gjy004.icu/) |
+| 🏋️ [**健身 Personal-Agent**](https://github.com/guojunyu12/Personal-Agent) | 把训练打卡、餐照确认和体重变化记在一处，每周一起复盘。 | [![Personal-Agent 星标数](https://img.shields.io/github/stars/guojunyu12/Personal-Agent?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/Personal-Agent/stargazers) |
+| 🧰 [**GEO 自动化工具包**](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) | 帮内容运营把主稿改成多平台稿件，再核对豆包回答里是否提到了品牌。 | [![GEO 工具包星标数](https://img.shields.io/github/stars/guojunyu12/GEO-Automation-Skill-Pack?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/GEO-Automation-Skill-Pack/stargazers) |
 
-`在线产品` `独立开发`
+<details>
+<summary>当前版本与使用资料</summary>
 
-- **解决什么**　写完文章，还要翻素材、试位置、重新排版。梗屿按段落推荐配图，作者可以直接换图、调位置。
-- **当前版本**　网页版支持从最多 100 张候选素材中推荐配图，调好后可复制到公众号编辑器，也可导出 Markdown 或下载图文卡。
-- **入口**　[在线体验](https://gjy004.icu/) · [看设计过程](https://guojunyu12.github.io/cases/moodisle.html)
+- **梗屿网页版**　独立开发。每次从最多 100 张候选素材中推荐配图，支持手动调整、导出 Markdown 和下载图文卡。[设计过程](https://guojunyu12.github.io/cases/moodisle.html)
+- **健身助手 · 12 月 4 日版**　基于开源 Personal-Agent 的本地扩展。餐照识别先给出食材和份量，用户确认后才写入记录。[本版使用指南](https://github.com/guojunyu12/Personal-Agent/blob/a8c277ff6e434fffba320b3f52cc3085bd68e1f9/README.md)
+- **GEO 工具包 · 12 月 4 日版**　含 5 个 Skill 和 10 个 Python 脚本，支持 4 个平台的候选稿，并可根据实际采集的豆包回答生成对比报告。[写作提纲模板](https://github.com/guojunyu12/GEO-Automation-Skill-Pack/blob/main/templates/article-brief.template.md)
 
-### 🏋️ 健身 Personal-Agent
-
-`本地应用` `开源扩展`
-
-- **解决什么**　训练、饮食和体重常记在不同地方。我基于开源 Personal-Agent 做了健身扩展，让训练者能在一处打卡，也能回看一周的变化。
-- **当前版本**　12 月 4 日的健身版支持对话打卡、餐照识别和周复盘。餐照先给出食材和份量，用户确认后才写入饮食记录。
-- **入口**　[查看源码](https://github.com/guojunyu12/Personal-Agent) · [本版使用指南](https://github.com/guojunyu12/Personal-Agent/blob/a8c277ff6e434fffba320b3f52cc3085bd68e1f9/README.md)
-
-### 🧰 GEO 自动化工具包
-
-`命令行` `内容运营`
-
-- **解决什么**　给多个平台写同一客户的内容时，运营要反复整理资料、改写稿件，还得核对豆包的回答里是否提到了品牌。
-- **当前版本**　12 月 4 日公开版包含 5 个 Skill 和 10 个 Python 脚本。它能把主稿改写为 4 个平台的候选稿，也能用实际采集的豆包回答生成对比报告。
-- **入口**　[查看源码](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) · [查看写作提纲模板](https://github.com/guojunyu12/GEO-Automation-Skill-Pack/blob/main/templates/article-brief.template.md)
+</details>
 
 ## 🎯 我的优势
 
