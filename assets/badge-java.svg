@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="91" height="26" viewBox="0 0 91 26" role="img" aria-labelledby="title">
+  <title id="title">Java 后端</title>
+  <rect x=".5" y=".5" width="90" height="25" rx="6" fill="#eef2f8" stroke="#aebed0"/>
+  <g fill="none" stroke="#45607d" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8.5" y="6.8" width="14" height="5.1" rx="1.6"/>
+    <rect x="8.5" y="14.1" width="14" height="5.1" rx="1.6"/>
+    <path d="M11.2 9.4h.8m5.5 0h2m-8.3 7.3h.8m5.5 0h2"/>
+  </g>
+  <text x="28" y="17.2" fill="#2e4158" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-weight="600" font-size="12.5">Java 后端</text>
+</svg>
