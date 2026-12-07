@@ -31,7 +31,13 @@
 | 🧰 [**GEO 自动化工具包**](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) | 帮内容运营把主稿改成多平台稿件，再核对豆包回答里是否提到了品牌。 | [![GEO 工具包星标数](https://img.shields.io/github/stars/guojunyu12/GEO-Automation-Skill-Pack?style=flat-square&label=stars&color=151515)](https://github.com/guojunyu12/GEO-Automation-Skill-Pack) |
 
 <details>
-<summary>当前版本与使用资料</summary>
+<summary>梗屿配图实录 · 当前版本与使用资料</summary>
+
+**梗屿配图实录 · 13 秒**　在本地工作台选取一段正文，用「开始配图」和「换一张」从原创示例图库挑图，最后打开「公众号排版」查看插入后的正文。
+
+![梗屿实际操作录屏：选中一个段落，挑选配图，并查看插图后的正文](./assets/moodisle-article-demo.gif)
+
+[打开梗屿，给文章配图](https://gjy004.icu/moodisle/zh/match)
 
 - **梗屿网页版**　独立开发。每次从最多 100 张候选素材中推荐配图，支持手动调整、导出 Markdown 和下载图文卡。[设计过程](https://guojunyu12.github.io/cases/moodisle.html)
 - **健身助手 · 12 月 4 日版**　基于开源 Personal-Agent 的本地扩展。餐照识别先给出食材和份量，用户确认后才写入记录。[本版使用指南](https://github.com/guojunyu12/Personal-Agent/blob/a8c277ff6e434fffba320b3f52cc3085bd68e1f9/README.md)
