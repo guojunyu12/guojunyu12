@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="332" viewBox="0 0 960 332" role="img" aria-labelledby="title description">
+  <title id="title">郭峻宇 · AI 产品经理</title>
+  <desc id="description">帮运营改广告，帮员工查资料。右侧以橙色剪辑标记串起视频画格和带有重点标注的资料页。</desc>
+  <defs>
+    <pattern id="dot-grid" width="15" height="15" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#c8c9c5"/>
+    </pattern>
+    <linearGradient id="grid-fade">
+      <stop offset="0" stop-color="#000"/>
+      <stop offset=".42" stop-color="#444"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="960" height="332" fill="url(#grid-fade)"/>
+    </mask>
+    <clipPath id="video-frame">
+      <rect x="16" y="17" width="194" height="90" rx="3"/>
+    </clipPath>
+    <style>
+      .type { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Noto Sans SC", sans-serif; }
+    </style>
+  </defs>
+  <rect width="960" height="332" rx="14" fill="#fbfbf8"/>
+  <rect x="1" y="1" width="958" height="330" rx="13" fill="url(#dot-grid)" mask="url(#grid-mask)"/>
+  <rect x=".75" y=".75" width="958.5" height="330.5" rx="13.25" fill="none" stroke="#d9dad5" stroke-width="1.5"/>
+
+  <g class="type">
+    <text x="43" y="122" fill="#151614" font-size="85" font-weight="740" letter-spacing="-4">郭峻宇</text>
+    <text x="46" y="187" fill="#41423f" font-size="49" font-weight="580" letter-spacing="-1.5">AI 产品经理</text>
+    <path d="M48 216h41" fill="none" stroke="#ed591d" stroke-width="4"/>
+    <text x="45" y="272" fill="#20221f" font-size="36" font-weight="480" letter-spacing="-1">帮运营改广告，帮员工查资料。</text>
+  </g>
+
+  <!-- Source pages and an annotated video timeline. -->
+  <g aria-hidden="true">
+    <g transform="translate(720 38) rotate(7 85 102)">
+      <rect x="9" y="5" width="163" height="198" rx="4" fill="#e7e8e0" stroke="#94978f" stroke-width="1.5"/>
+      <path d="M6 0h119l37 37v158a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4Z" fill="#fffefa" stroke="#393c35" stroke-width="2"/>
+      <path d="M125 1v36h36" fill="#e8e9e1" stroke="#393c35" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M21 37h64" fill="none" stroke="#252822" stroke-width="7"/>
+      <path d="M21 62h114m-114 13h96m-96 35h114m-114 13h81m-81 13h103" fill="none" stroke="#9b9f94" stroke-width="3"/>
+      <path d="M19 87.5 110 86l-.5 10-89 1Z" fill="#ffba90"/>
+      <path d="M21 92h84" stroke="#46483d" stroke-width="3"/>
+    </g>
+
+    <g transform="translate(623 134) rotate(-5 112 73)">
+      <rect x="4" y="6" width="226" height="143" rx="7" fill="#aaa99f" opacity=".38"/>
+      <rect width="226" height="143" rx="7" fill="#272925" stroke="#141613" stroke-width="2"/>
+      <g clip-path="url(#video-frame)">
+        <rect x="16" y="17" width="194" height="90" fill="#e8e9df"/>
+        <circle cx="177" cy="39" r="14" fill="#afb4a5"/>
+        <path d="m4 102 51-48 32 22 37-33 103 67H4Z" fill="#8b9282"/>
+        <path d="m0 106 54-22 29 7 50-31 42 25 18-11 40 24v18H0Z" fill="#4b5147"/>
+        <path d="M16 110c50-34 69-12 100-35 24-17 39-13 66-24" fill="none" stroke="#d3d8c9" stroke-width="2"/>
+        <path d="M112 15v95" stroke="#272925" stroke-width="5"/>
+      </g>
+      <path d="m18 118 9 5-9 5Z" fill="#fffefa"/>
+      <path d="M39 123h168" stroke="#73776b" stroke-width="3" stroke-linecap="round"/>
+      <path d="M39 123h85" stroke="#e0e2d7" stroke-width="3" stroke-linecap="round"/>
+      <path d="m118 8 13 0v7l-6.5 6.5L118 15Z" fill="#ff692b"/>
+      <path d="M124.5 16v119" stroke="#ff692b" stroke-width="3"/>
+    </g>
+    <path d="M875 188h26v77h-38" fill="none" stroke="#ca5d2a" stroke-width="2" stroke-dasharray="3.5 5"/>
+    <circle cx="875" cy="188" r="3.5" fill="#e65c21"/>
+    <circle cx="863" cy="265" r="3.5" fill="#e65c21"/>
+  </g>
+</svg>
