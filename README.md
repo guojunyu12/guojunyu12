@@ -1,4 +1,9 @@
-<a href="https://guojunyu12.github.io/"><img src="./assets/profile-banner.svg?v=2" width="100%" alt="郭峻宇 Junyu Guo · AI 产品经理，点击进入个人网站" /></a>
+<a href="https://guojunyu12.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/guojunyu12/guojunyu12/main/assets/profile-banner-still.svg" />
+    <img src="./assets/profile-banner.svg?v=2" width="100%" alt="郭峻宇 Junyu Guo · AI 产品经理，点击进入个人网站" />
+  </picture>
+</a>
 
 # 👋 我是郭峻宇，AI 产品经理
 
